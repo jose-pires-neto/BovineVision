@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir)",
+      "Read(//c/Users/jose8/Downloads/**)",
+      "Bash(unzip:*)",
+      "Bash(mkdir:*)",
+      "Bash(cat:*)",
+      "Bash(curl:*)",
+      "Bash(./darknet_src/build/darknet:*)",
+      "Bash(nvidia-smi:*)",
+      "Bash(nvcc:*)",
+      "Bash(dir darknet_src\\darknet)",
+      "Bash(dir:*)",
+      "Bash(python test:*)",
+      "Bash(\"darknet_src\\build\\darknet\\x64\\darknet_no_gpu.exe\" detector test \"data\\carcaca.data\" \"cfg\\carcaca-yolov3-tiny.cfg\" \"backup\\carcaca-yolov3-tiny_final.weights\" \"C:\\Users\\jose8\\OneDrive\\Desktop\\TCC-Carcaça\\uploads\\imagem_colo2_n316_jpg.rf.0f237812bb097852ebddf39be0462b71.jpg\" -thresh 0.05 -dont_show)",
+      "Bash(findstr:*)",
+      "Bash(\"darknet_src\\build\\darknet\\x64\\darknet_no_gpu.exe\" detector test \"data\\carcaca.data\" \"cfg\\carcaca-yolov3-tiny.cfg\" \"backup\\carcaca-yolov3-tiny_final.weights\" \"data\\train\\imagem_colo2_n316_jpg.rf.0f237812bb097852ebddf39be0462b71.jpg\" -thresh 0.01 -dont_show)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
